@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f1115;
+  color: #e8eef6;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+.chart-container {
+  position: relative;
+  width: min(600px, 90vw);
+  height: 420px;
+  background: #161a22;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.chart-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
